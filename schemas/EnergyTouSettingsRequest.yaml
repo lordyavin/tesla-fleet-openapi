@@ -1,0 +1,7 @@
+type: object
+properties:
+  tou_settings:
+    type: object
+    properties:
+      tariff_content_v2:
+        $ref: './EnergyTariffContentV2.yaml'

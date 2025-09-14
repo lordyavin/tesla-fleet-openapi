@@ -1,0 +1,43 @@
+type: object
+properties:
+  version:
+    type: string          
+  code:
+    type: string
+  name:
+    type: string
+  utility:
+    type: string
+  currency:
+    enum:
+      - USD
+      - EUR            
+      - GBP
+  monthly_minimum_bill:
+    type: number
+  min_applicable_demand:
+    type: number
+  max_applicable_demand:
+    type: number
+  monthly_charges:
+    type: number
+  daily_charges:
+    type: array
+    items:
+      $ref: './EnergyDailyCharge.yaml'
+  daily_demand_charges:
+    type: object        
+  demand_charges: # <---- dictionary
+    type: object
+    additionalProperties:
+      $ref: './EnergyRates.yaml'
+  energy_charges: # <---- dictionary
+    type: object
+    additionalProperties:
+      $ref: './EnergyRates.yaml'
+  seasons:  # <---- dictionary
+    type: object
+    additionalProperties:
+      $ref: './EnergySeason.yaml'
+  sell_tariff:
+    $ref: './EnergySellTariffV2.yaml'

@@ -1,0 +1,23 @@
+description: The tariff spec for bying energy. Probably a duplicate of EnergyTariffContentV2
+type: object
+properties:
+  name:
+    type: string
+  utility:
+    type: string
+  daily_charges:
+    type: array
+    items:
+      $ref: './EnergyDailyCharge.yaml'
+  demand_charges: # <---- dictionary
+    type: object
+    additionalProperties:
+      $ref: './EnergyRates.yaml'
+  energy_charges: # <---- dictionary
+    type: object
+    additionalProperties:
+      $ref: './EnergyRates.yaml'
+  seasons: # <---- dictionary
+    type: object
+    additionalProperties:
+      $ref: './EnergySeason.yaml'

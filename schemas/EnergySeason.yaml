@@ -1,0 +1,14 @@
+type: object
+properties:
+  fromDay:
+    type: integer
+  toDay:
+    type: integer
+  fromMonth:
+    type: integer
+  toMonth:
+    type: integer
+  tou_periods: # <---- dictionary
+    type: object
+    additionalProperties:
+      $ref: './EnergyTouPeriods.yaml'

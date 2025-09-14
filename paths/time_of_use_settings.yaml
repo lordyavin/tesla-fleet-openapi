@@ -1,0 +1,17 @@
+post:
+  parameters:
+    - name: energy_site_id
+      in: path
+      description: The id of the Energy Site.
+      required: true
+      schema:
+        type: string
+  requestBody:
+    required: true
+    content:
+      application/json:
+        schema:
+          $ref: '../schemas/EnergyTouSettingsRequest.yaml'
+  responses:
+    201:
+      description: Tariff updated

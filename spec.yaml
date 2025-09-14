@@ -396,7 +396,7 @@ components:
               type: number
               format: double
             tariff_content_v2:
-              $ref: '#/components/schemas/EnergyTariffContent'
+              $ref: './schemas/EnergyTariffContentV2.yaml'
             vpp_backup_reserve_percent:
               type: number
               format: double
@@ -676,3 +676,5 @@ paths:
             application/json:
               schema:
                 $ref: '#/components/schemas/EnergySiteInfoResponse'
+  /api/1/energy_sites/{energy_site_id}/time_of_use_settings:
+    $ref: './paths/time_of_use_settings.yaml'

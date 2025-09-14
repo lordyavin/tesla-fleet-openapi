@@ -1,0 +1,6 @@
+type: object
+properties:
+  rates:
+    type: object
+    additionalProperties:
+      type: number
