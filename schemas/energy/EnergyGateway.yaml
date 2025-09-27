@@ -1,0 +1,22 @@
+type: object
+properties:
+  device_id:
+    type: string
+  din:
+    type: string
+  serial_number:
+    type: string
+  part_number:
+    type: string
+  part_type:
+    type: integer
+  part_name:
+    type: string
+  is_active:
+    type: boolean
+  site_id:
+    type: string
+  firmware_version:
+    type: string
+  updated_datetime:
+    type: string

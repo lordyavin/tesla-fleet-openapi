@@ -1,0 +1,32 @@
+type: object
+properties:
+  solar_power:
+    type: number
+    format: double
+  percentage_charged:
+    type: number
+    format: double
+  battery_power:
+    type: number
+    format: double
+  load_power:
+    type: number
+    format: double
+  grid_status:
+    type: string
+  grid_power:
+    type: number
+    format: double
+  generator_power:
+    type: number
+    format: double
+  wall_connectors:
+    type: array
+    items:
+      type: object
+  island_status:
+    type: string
+  storm_mode_active:
+    type: boolean
+  timestamp:
+    type: string

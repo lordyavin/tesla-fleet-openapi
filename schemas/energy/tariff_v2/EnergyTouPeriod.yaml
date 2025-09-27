@@ -1,0 +1,14 @@
+type: object
+properties:
+  fromDayOfWeek:
+    type: integer
+  toDayOfWeek:
+    type: integer
+  fromHour:
+    type: integer
+  fromMinute:
+    type: integer
+  toHour:
+    type: integer
+  toMinute:
+    type: integer

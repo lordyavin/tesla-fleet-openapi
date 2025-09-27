@@ -1,0 +1,17 @@
+EnergySeason:
+  type: object
+  properties:
+    fromDay:
+      type: integer
+    toDay:
+      type: integer
+    fromMonth:
+      type: integer
+    toMonth:
+      type: integer
+    tou_periods:
+      type: object
+      additionalproperties:
+        type: array
+        items:
+          $ref: './EnergyTouPeriod'

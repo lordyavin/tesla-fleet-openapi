@@ -1,0 +1,63 @@
+type: object
+properties:
+  energy_site_id:
+    type: integer
+    format: int32
+  device_type:
+    type: string
+  resource_type:
+    type: string
+  site_name:
+    type: string
+  id:
+    type: string
+  gateway_id:
+    type: string
+  asset_site_id:
+    type: string
+  warp_site_number:
+    type: string
+  percentage_charged:
+    type: number
+    format: double
+  battery_type:
+    type: string
+  battery_power:
+    type: number
+    format: double
+  go_off_grid_test_banner_enabled:
+    type: boolean
+  storm_mode_enabled:
+    type: boolean
+  powerwall_onboarding_settings_set:
+    type: boolean
+  powerwall_tesla_electric_interested_in:
+    type: boolean
+  vpp_tour_enabled:
+    type: boolean
+  components:
+    type: object
+    properties:
+      battery:
+        type: boolean
+      battery_type:
+        type: string
+      solar:
+        type: boolean
+      grid:
+        type: boolean
+      load_meter:
+        type: boolean
+      market_type:
+        type: string
+      gateways:
+        type: array
+        items:
+          $ref: './EnergyGateway.yaml'
+  charge_on_solar_capable:
+    type: boolean
+  features:
+    type: object
+    properties:
+      rate_plan_manager_no_pricing_constraint:
+        type: boolean

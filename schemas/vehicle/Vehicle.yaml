@@ -1,0 +1,55 @@
+type: object
+properties:
+  id:
+    type: integer
+  user_id:
+    type: integer
+  vehicle_id:
+    type: integer
+  vin:
+    type: string
+  color: 
+    type: string
+  access_type:
+    type: string
+  display_name:
+    type: string
+  option_codes: 
+    type: string
+  cached_data:
+    type: object
+  mobile_access_disabled:
+    type: boolean
+  granular_access: 
+    type: object
+    properties:
+      hide_private:
+        type: boolean  
+  tokens: 
+    type: array
+    items:
+      type: string
+  state: 
+    type: string
+    enum:
+      - online
+      - offline
+  in_service: 
+    type: boolean
+  id_s:
+    type: string
+  calendar_enabled:
+    type: boolean
+  api_version:
+    type: string
+  backseat_token:
+    type: string
+  backseat_token_updated_at:
+    type: string
+  device_type:
+    $ref: ../DeviceType.yaml
+  command_signing:
+    type: string
+    enum:
+      - off
+      - on

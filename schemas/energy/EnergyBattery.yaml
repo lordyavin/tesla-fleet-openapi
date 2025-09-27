@@ -1,0 +1,25 @@
+type: object
+properties:
+  device_id:
+    type: string
+  din:
+    type: string
+  serial_number:
+    type: string
+  part_number:
+    type: string
+  part_type:
+    type: string
+  part_name:
+    type: string
+  nameplate_max_charge_power:
+    type: number
+    format: double
+  nameplate_max_discharge_power:
+    type: number
+    format: double
+  nameplate_energy:
+    type: number
+    format: double
+  is_active:
+    type: boolean

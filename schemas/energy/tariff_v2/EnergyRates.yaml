@@ -1,6 +1,6 @@
 type: object
 properties:
-  rates:
+  rates: # <---- dictionary
     type: object
     additionalProperties:
       type: number

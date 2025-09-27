@@ -1,7 +1,7 @@
 type: object
 properties:
   version:
-    type: string          
+    type: integer          
   code:
     type: string
   name:
@@ -9,10 +9,11 @@ properties:
   utility:
     type: string
   currency:
+    type: string
     enum:
-      - USD
-      - EUR            
-      - GBP
+      - "USD"
+      - "EUR"            
+      - "GBP"
   monthly_minimum_bill:
     type: number
   min_applicable_demand:

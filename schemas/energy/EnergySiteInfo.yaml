@@ -1,0 +1,125 @@
+type: object
+properties:
+  id:
+    type: string
+  site_name:
+    type: string
+  backup_reserve_percent:
+    type: integer
+  default_real_mode:
+    type: string
+  installation_date:
+    type: string
+  user_settings:
+    $ref: ./EnergyUserSettings.yaml
+  app_settings:
+    type: object
+    properties:
+      live_status_local_refresh_s:
+        type: integer
+  components:
+    type: object
+    properties:
+      solar:
+        type: boolean
+      solar_type:
+        type: string
+      battery:
+        type: boolean
+      grid:
+        type: boolean
+      backup:
+        type: boolean
+      gateway:
+        type: string
+      load_meter:
+        type: boolean
+      tou_capable:
+        type: boolean
+      storm_mode_capable:
+        type: boolean
+      off_grid_vehicle_charging_reserve_supported:
+        type: boolean
+      vehicle_charging_performance_view_enabled:
+        type: boolean
+      vehicle_charging_solar_offset_view_enabled:
+        type: boolean
+      battery_solar_offset_view_enabled:
+        type: boolean
+      solar_value_enabled:
+        type: boolean
+      energy_value_header:
+        type: string
+      energy_value_subheader:
+        type: string
+      energy_service_self_scheduling_enabled:
+        type: boolean
+      show_battery_soe_graph:
+        type: boolean
+      show_grid_import_battery_source_cards:
+        type: boolean
+      set_islanding_mode_enabled:
+        type: boolean
+      wifi_commissioning_enabled:
+        type: boolean
+      backup_time_remaining_enabled:
+        type: boolean
+      battery_type:
+        type: string
+      configurable:
+        type: boolean
+      grid_services_enabled:
+        type: boolean
+      gateways:
+        type: array
+        items:
+          $ref: './EnergyGateway.yaml'
+      batteries:
+        type: array
+        items:
+          $ref: './EnergyBattery.yaml'
+      customer_preferred_export_rule:
+        type: string
+      edit_setting_permission_to_export:
+        type: boolean
+      edit_setting_grid_charging:
+        type: boolean
+      edit_setting_energy_exports:
+        type: boolean
+      system_alerts_enabled:
+        type: boolean
+      service_mode_enabled:
+        type: boolean
+      support_manual_backup:
+        type: boolean
+  version:
+    type: string
+  battery_count:
+    type: integer
+  tariff_content:
+    $ref: './tariff_v1/EnergyTariffContentV1.yaml'
+  nameplate_power:
+    type: number
+    format: double
+  nameplate_energy:
+    type: number
+    format: double
+  installation_time_zone:
+    type: string
+  off_grid_vehicle_charging_reserve_percent:
+    type: integer
+  max_site_meter_power_ac:
+    type: number
+    format: double
+  min_site_meter_power_ac:
+    type: number
+    format: double
+  tariff_content_v2:
+    $ref: './tariff_v2/EnergyTariffContentV2.yaml'
+  vpp_backup_reserve_percent:
+    type: number
+    format: double
+  utility:
+    type: string
+  island_config:
+    type: object

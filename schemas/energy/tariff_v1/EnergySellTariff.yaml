@@ -1,0 +1,32 @@
+EnergySellTariff:
+  type: object
+  properties:
+    name:
+      type: string
+    utility:
+      type: string
+    daily_charges:
+      type: array
+      items:
+        type: object
+        properties:
+          amount:
+            type: number
+          name:
+            type: string
+    demand_charges:
+      type: object
+      addtionalproperties:
+        type: object
+        addtionalproperties:
+            type: number
+    energy_charges:
+      type: object
+      addtionalproperties:
+        type: object
+        addtionalproperties:
+            type: number
+    seasons:
+      type: object
+      additionalproperties:
+        $ref: './EnergySeason.yaml'

@@ -1,4 +1,9 @@
 post:
+  tags:
+    - Energy
+  security:
+    - OAuth2:
+      - energy_cmds
   parameters:
     - name: energy_site_id
       in: path
@@ -11,7 +16,16 @@ post:
     content:
       application/json:
         schema:
-          $ref: '../schemas/EnergyTouSettingsRequest.yaml'
+          $ref: '../schemas/energy/tariff_v2/EnergyTouSettingsRequest.yaml'
   responses:
-    201:
+    200:
       description: Tariff updated
+      content:
+        application/json:
+          schema:
+            response:
+              type: object
+              code: 
+                type: integer
+              message:
+                type: string

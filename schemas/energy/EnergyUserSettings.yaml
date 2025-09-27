@@ -1,0 +1,14 @@
+type: object
+properties:
+  go_off_grid_test_banner_enabled:
+    type: boolean
+  storm_mode_enabled:
+    type: boolean
+  powerwall_onboarding_settings_set:
+    type: boolean
+  powerwall_tesla_electric_interested_in:
+    type: boolean
+  vpp_tour_enabled:
+    type: boolean
+  off_grid_vehicle_charging_enabled:
+    type: boolean
